@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "comment": "Claude / Anthropic",
+      "domain_suffix": [
+        "anthropic.com",
+        "claude.ai",
+        "anthropicusercontent.com"
+      ],
+      "domain_keyword": [
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "comment": "Gemini / Google AI (Note: Gemini works best if all Google services are proxied)",
+      "domain": [
+        "gemini.google.com",
+        "bard.google.com",
+        "aistudio.google.com",
+        "alkalimakersuite-pa.clients6.google.com",
+        "generativelanguage.googleapis.com",
+        "proactivebackend-pa.googleapis.com"
+      ],
+      "domain_suffix": [
+        "deepmind.com",
+        "deepmind.google",
+        "ai.google.dev",
+        "makersuite.google.com"
+      ]
+    },
+    {
+      "comment": "ChatGPT / OpenAI (Consolidated)",
+      "domain": [
+        "chat.openai.com.cdn.cloudflare.net",
+        "openai-api.arkoselabs.com",
+        "browser-intake-datadoghq.com",
+        "static.cloudflareinsights.com",
+        "o33249.ingest.sentry.io"
+      ],
+      "domain_suffix": [
+        "openai.com",
+        "chatgpt.com",
+        "ai.com",
+        "oaistatic.com",
+        "oaiusercontent.com",
+        "identrust.com",
+        "auth0.com",
+        "arkoselabs.com",
+        "sentry.io",
+        "intercom.io",
+        "featuregates.org",
+        "statsig.com",
+        "statsigapi.net"
+      ],
+      "domain_keyword": [
+        "openai",
+        "chatgpt"
+      ]
+    },
+    {
+      "comment": "Grok / xAI / Twitter (Grok is integrated into X)",
+      "domain_suffix": [
+        "x.ai",
+        "grok.x.ai",
+        "x.com",
+        "twitter.com",
+        "t.co",
+        "twimg.com",
+        "psc.x.com"
+      ],
+      "domain_keyword": [
+        "grok"
+      ]
+    }
+  ]
+}
