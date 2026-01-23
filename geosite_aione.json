@@ -14,6 +14,26 @@
     },
     {
       "domain": [
+        "openai.com",
+        "chatgpt.com",
+        "challenges.cloudflare.com"
+      ],
+      "domain_suffix": [
+        "openai.com",
+        "chatgpt.com",
+        "oaistatic.com",
+        "oaiusercontent.com",
+        "ai.com",
+        "auth0.com",
+        "identrust.com"
+      ],
+      "domain_keyword": [
+        "openai",
+        "chatgpt"
+      ]
+    },
+    {
+      "domain": [
         "gemini.google.com",
         "bard.google.com",
         "aistudio.google.com",
@@ -72,3 +92,4 @@
     }
   ]
 }
+
