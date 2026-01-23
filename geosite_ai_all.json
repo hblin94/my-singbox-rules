@@ -1,0 +1,90 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "openai.com",
+        "chatgpt.com",
+        "chat.openai.com",
+        "api.openai.com",
+        "challenges.cloudflare.com",
+        "openai-api.arkoselabs.com",
+        "browser-intake-datadoghq.com",
+        "static.cloudflareinsights.com",
+        "o33249.ingest.sentry.io"
+      ],
+      "domain_suffix": [
+        "openai.com",
+        "chatgpt.com",
+        "oaistatic.com",
+        "oaiusercontent.com",
+        "ai.com",
+        "auth0.com",
+        "identrust.com",
+        "arkoselabs.com",
+        "sentry.io",
+        "intercom.io",
+        "featuregates.org",
+        "statsig.com",
+        "statsigapi.net"
+      ],
+      "domain_keyword": [
+        "openai",
+        "chatgpt"
+      ]
+    },
+    {
+      "domain": [
+        "claude.ai",
+        "console.anthropic.com",
+        "api.anthropic.com"
+      ],
+      "domain_suffix": [
+        "anthropic.com",
+        "claude.ai",
+        "anthropicusercontent.com"
+      ],
+      "domain_keyword": [
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "domain": [
+        "gemini.google.com",
+        "bard.google.com",
+        "aistudio.google.com",
+        "alkalimakersuite-pa.clients6.google.com",
+        "generativelanguage.googleapis.com",
+        "proactivebackend-pa.googleapis.com"
+      ],
+      "domain_suffix": [
+        "deepmind.com",
+        "deepmind.google",
+        "ai.google.dev",
+        "makersuite.google.com"
+      ],
+      "domain_keyword": [
+        "gemini",
+        "bard"
+      ]
+    },
+    {
+      "domain": [
+        "grok.x.ai"
+      ],
+      "domain_suffix": [
+        "x.ai",
+        "grok.x.ai",
+        "x.com",
+        "twitter.com",
+        "t.co",
+        "twimg.com",
+        "psc.x.com"
+      ],
+      "domain_keyword": [
+        "grok"
+      ]
+    }
+  ]
+}
